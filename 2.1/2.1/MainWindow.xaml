@@ -1,0 +1,61 @@
+﻿<Window x:Class="_2._1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_2._1"
+        mc:Ignorable="d"
+        Title="Поиск наибольшего числа" Height="500" Width="600">
+    
+    <Grid Margin="0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="300"/>
+            <RowDefinition Height="150"/>
+        </Grid.RowDefinitions>
+
+
+        <StackPanel Grid.Row="1" 
+                    VerticalAlignment="Center" 
+                    HorizontalAlignment="Center"
+                    Width="350">
+            
+            <TextBlock Text="Число 1:" 
+                       FontSize="14" />
+            <TextBox x:Name="Number1TextBox"
+                     Height="30"
+                     VerticalContentAlignment="Center"/>
+
+            <TextBlock Text="Число 2:" 
+                       FontSize="14" />
+            <TextBox x:Name="Number2TextBox"
+                     Height="30"
+                     VerticalContentAlignment="Center"/>
+            
+            <TextBlock Text="Число 3:" 
+                       FontSize="14" />
+            <TextBox x:Name="Number3TextBox"
+                     Height="30"
+                     VerticalContentAlignment="Center"/>
+
+            <Button x:Name="FindMaxButton"
+                    Content="Найти наибольшее число"
+                    Height="45"
+                    FontSize="16"
+                    Click="FindMaxButton_Click"/>
+            
+            <StackPanel>
+                <TextBlock Text="Результат:" 
+                               FontSize="14"/>
+
+                <TextBlock x:Name="ResultTextBlock"
+                           FontSize="18"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+            </StackPanel>
+        </StackPanel>
+        
+        <TextBlock Grid.Row="2"
+                   Text="Программа сравнивает три числа и выводит наибольшее"/>
+    </Grid>
+</Window>
