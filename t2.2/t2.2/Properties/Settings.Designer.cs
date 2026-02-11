@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace _2._2.Properties
+namespace t2._2.Properties
 {
 
 

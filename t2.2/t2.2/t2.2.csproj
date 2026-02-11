@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{F535B9E6-1022-46B5-A4D8-FC789AC263D4}</ProjectGuid>
+    <ProjectGuid>{A251658E-A83A-4883-ADB7-9FB790DFC9F6}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>_2._2</RootNamespace>
-    <AssemblyName>2.2</AssemblyName>
+    <RootNamespace>t2._2</RootNamespace>
+    <AssemblyName>t2.2</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
