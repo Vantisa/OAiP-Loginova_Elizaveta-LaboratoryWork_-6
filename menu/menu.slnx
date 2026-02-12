@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../2.1/2.1/2.1.csproj" Id="24a66edc-d440-4484-ae0d-5e56b608a8bf" />
+  <Project Path="../t2.2/t2.2/t2.2.csproj" Id="a251658e-a83a-4883-adb7-9fb790dfc9f6" />
+  <Project Path="../t2.3/t2.3/t2.3.csproj" Id="78f2c5e9-2158-49df-acc7-08f7c89e7956" />
+  <Project Path="../t2.4/t2.4/t2.4.csproj" Id="3e3ae9b7-94b7-47e8-a7c1-d8c9e126a04f" />
+  <Project Path="../t2.5/t2.5/t2.5.csproj" Id="552bfc5c-0fd9-4f1f-8d32-48e449ae306d" />
+  <Project Path="../t2.6/t2.6/t2.6.csproj" Id="0ea52bde-4f6d-4bdb-b87e-99aaf7a5fa49" />
+  <Project Path="menu/menu.csproj" Id="cf0306f9-f9ee-4d65-8370-35a45b15120c" />
+</Solution>
